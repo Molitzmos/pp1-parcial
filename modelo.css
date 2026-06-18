@@ -1,0 +1,56 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  font-family: "Times New Roman", Times, serif;
+  font-size: medium;
+  box-sizing: content-box;
+}
+
+input {
+  width: 100%;
+}
+
+.contenedor {
+  border: 2px solid red;
+  width: 50%;
+  margin: 4rem auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+
+  margin-top: 1rem;
+}
+
+.boton-ing {
+  background-color: lightblue;
+  color: black;
+  border-radius: 1px;
+  text-align: center;
+  margin-top: 1rem;
+  width: 35%;
+}
+
+.boton-reg {
+  background-color: blue;
+  color: white;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  display: block;
+  margin-top: 2rem;
+}
+.boton-olvido {
+  background-color: darkblue;
+  color: wheat;
+  padding: 5px;
+  border-radius: 1px;
+}
+.se-olvido {
+  margin-top: 1rem;
+}
